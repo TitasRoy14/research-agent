@@ -42,7 +42,7 @@ export default function Home() {
 
   return (
     <main className="max-w-3xl mx-auto px-4 py-10">
-      <h1 className="text-2xl font-semibold mb-1">Zephra Research Agent</h1>
+      <h1 className="text-2xl font-semibold mb-1">Advanced Research Agent</h1>
       <p className="text-slate-500 mb-6">Multi-source, evidence-grounded research answers.</p>
 
       <form onSubmit={handleSubmit} className="flex gap-2 mb-8">

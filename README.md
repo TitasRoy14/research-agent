@@ -1,4 +1,4 @@
-# Zephra Multi-Source Web Research Agent
+# Advanced Multi-Source Web Research Agent
 
 A research agent that answers a natural-language question by querying
 two independent web-search providers, deduplicating and ranking the
